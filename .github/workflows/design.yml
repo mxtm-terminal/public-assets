@@ -1,0 +1,31 @@
+name: Interface checks
+on:
+  pull_request:
+  merge_group:
+  push:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
+permissions:
+  contents: read
+jobs:
+  design:
+    name: Design index and tokens
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node design-index.mjs
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha || github.event.before }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: design-index
+          path: design-index.json
+          if-no-files-found: error
