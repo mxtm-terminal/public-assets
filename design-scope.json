@@ -1,0 +1,38 @@
+{
+  "repository": "mxtm-terminal/public-assets",
+  "labels": {
+    "brand": "Brand asset"
+  },
+  "areas": {
+    "brand": [
+      "brand"
+    ]
+  },
+  "roots": {},
+  "files": {
+    "mxtm-dark-logo.svg": [
+      "brand"
+    ],
+    "mxtm-dev-dark-logo.svg": [
+      "brand"
+    ],
+    "mxtm-dev-favicon.ico": [
+      "brand"
+    ],
+    "mxtm-dev-logo.svg": [
+      "brand"
+    ],
+    "mxtm-favicon.ico": [
+      "brand"
+    ],
+    "mxtm-logo.svg": [
+      "brand"
+    ],
+    "xfine-logo-dark.svg": [
+      "brand"
+    ],
+    "xfine-logo.svg": [
+      "brand"
+    ]
+  }
+}
